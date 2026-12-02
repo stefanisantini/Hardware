@@ -54,6 +54,6 @@ A instituição escolhida foi a **Fundação Toque**, organização sem fins luc
 
 ---
 
-###  Impacto Social
+###  Impacto e Aprendizado
 
 Foi uma experiência extremamente enriquecedora, que reforçou meu compromisso com a tecnologia como ferramenta de inclusão e transformação social. Senti-me profundamente útil em poder apoiar pessoas em situação de vulnerabilidade e contribuir com uma instituição tão generosa como a **Fundação Toque**, tendo também a oportunidade de aplicar na prática tudo o que aprendi durante o meu aprendizado de hardware.
