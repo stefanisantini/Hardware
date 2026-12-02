@@ -30,9 +30,8 @@ A instituição escolhida foi a **Fundação Toque**, organização sem fins luc
 
 | Limpeza da Placa-Mãe | Limpeza do Gabinete | Computadores Prontos |
 | :---: | :---: | :---: |
-| <img src="./hardware/assets/limpeza-placa-mae.jpeg" alt="Limpeza da placa-mãe" width="260"/> | <img src="./assets/limpeza-gabinete.jpeg" alt="Limpeza e organização do gabinete" width="260"/> | <img src="./assets/computadores-prontos.jpeg" alt="Computadores prontos após manutenção" width="260"/> |
+| <img src="./assents/limpeza-placa-mae.jpeg" alt="Limpeza da placa-mãe" width="260"/> | <img src="./assents/limpeza-gabinete.jpeg" alt="Limpeza e organização do gabinete" width="260"/> | <img src="./assents/computadores-prontos.jpeg" alt="Computadores prontos após manutenção" width="260"/> |
 | *Manutenção preventiva na placa-mãe* | *Higienização e organização interna* | *Estações configuradas com Windows 10* |
-
 ---
 
 ###  Ferramentas Utilizadas
