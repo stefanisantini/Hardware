@@ -1,7 +1,7 @@
 # Suporte e Manutenção de Computadores
 
  **Ano de realização:** 2025  
- **Instituição de Ensino:** SENAC — Curso Técnico em Informática  
+ **Instituição de Ensino:** SENAC - Curso Técnico em Informática  
  **Instituição Beneficiada:** Fundação Toque (Araraquara-SP)  
  **Atuação:** Assistente de Suporte e Manutenção de Computadores
 
